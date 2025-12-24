@@ -87,9 +87,9 @@
 
 ## 🌐 Connect With Me
 - 📧 Email: harshithhmk2@gmail.com  
-- 💼 LinkedIn: https://linkedin.com/in/your-link  
-- 🧑‍💻 GitHub: https://github.com/your-username  
-- 🧠 LeetCode: https://leetcode.com/your-id
+- 💼 LinkedIn: https://linkedin.com/in/harshith-kavali 
+- 🧑‍💻 GitHub: https://github.com/harshithhmk2
+- 🧠 LeetCode: https://leetcode.com/u/Harshith_Mudiraj/
 
 ---
 
